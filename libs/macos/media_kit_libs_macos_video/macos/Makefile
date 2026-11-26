@@ -1,8 +1,8 @@
 all: Frameworks/*.xcframework Frameworks/.symlinks
 
 MPV_XCFRAMEWORKS_REPOSITORY=freedom3219/libmpv-darwin-build
-MPV_XCFRAMEWORKS_VERSION=v0.6.0-nexvideo.2
-MPV_XCFRAMEWORKS_SHA256SUM=7eb3abc5060b69b54f435790c6570b7de7463ad5646031e7d1240cb7de503a95
+MPV_XCFRAMEWORKS_VERSION=v0.6.0-nexvideo.3
+MPV_XCFRAMEWORKS_SHA256SUM=9ddd50682257374eea8a6b540c57b946e304b8e0b081f7866b95ed427a61360f
 
 TAR=tar
 TAR_WILDCARDS_FLAG := $(shell ${TAR} --version 2>&1 | grep -q 'GNU' && echo "--wildcards" || echo "")
